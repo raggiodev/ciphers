@@ -1,25 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Caesar Cipher - By Joe Theorium</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" type="text/javascript" defer></script>
-</head>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <script src="/theme-init.js"></script>
 
-<body>
-  <main>
-    <h1>Caesar Cipher</h1>
-    <form id="cipher" autocomplete="off">
-      <input id="input-original" type="text" name="text" spellcheck="false" placeholder="Enter the text...">
-    </form>
-    <div id="result"></div>
-    <div class="range">
-      <input id="range" type="range" name="range" value="3" min="1" max="20" oninput="this.nextElementSibling.value = this.value">
-      <output>3</output>
-    </div>
-  </main>
+    <title>Ciphers | Banco criptográfico en tiempo real</title>
+    <meta
+      name="description"
+      content="Banco de trabajo criptográfico 100% local en navegador con 10 motores clásicos y bitwise en tiempo real: Caesar, ROT13+5/ROT47, Atbash, Affine, Vigenère, Beaufort, Rail Fence, Polybius 6x6, Morse ITU con audio y XOR Hex."
+    />
+    <link rel="canonical" href="https://ciphers.raggiodev.com/" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="https://ciphers.raggiodev.com/llms.txt"
+      title="Ciphers documentation for LLMs"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-</body>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ciphers" />
+    <meta property="og:title" content="Ciphers | Banco criptográfico en tiempo real" />
+    <meta
+      property="og:description"
+      content="10 motores criptográficos ejecutándose en vivo y 100% en memoria local, sin telemetría ni envío de datos."
+    />
+    <meta property="og:url" content="https://ciphers.raggiodev.com/" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Ciphers | Banco criptográfico en tiempo real" />
+    <meta
+      name="twitter:description"
+      content="10 cifrados clásicos y bitwise en vivo, 100% client-side, por Raggiodev (Fernando Andres Raggio)."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Ciphers",
+        "url": "https://ciphers.raggiodev.com/",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "inLanguage": ["es", "en"],
+        "description": "Banco de trabajo criptográfico 100% client-side que ejecuta 10 motores de cifrado y descifrado deterministas en tiempo real directamente en memoria.",
+        "author": {
+          "@id": "https://raggiodev.com/#person",
+          "@type": "Person",
+          "name": "Fernando Andres Raggio",
+          "alternateName": "Raggiodev",
+          "url": "https://raggiodev.com"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

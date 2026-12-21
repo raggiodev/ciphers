@@ -1,0 +1,34 @@
+# Ciphers
+
+> Real-time, 100% client-side multi-cipher cryptographic workbench running 10 deterministic encode/decode engines simultaneously in browser memory.
+
+- Live URL: https://ciphers.raggiodev.com/
+- Author: Raggiodev (Fernando Andres Raggio) (https://raggiodev.com)
+
+## Architecture and Privacy
+- Runs 100% client-side in memory using TypeScript and React with zero backend services.
+- Enforces `connect-src 'none'` via Content Security Policy: zero network requests, zero analytics, and zero telemetry.
+- Never persists user plaintext or ciphertext to `localStorage`; only UI preferences (theme, language, and cipher parameters) are saved locally.
+- Supports Spanish (default) and English interfaces, plus Dark and Light themes honoring `prefers-color-scheme`.
+
+## 10 Real-Time Cipher Engines (5 Thematic Blocks)
+
+### 01. Shift and Rotation
+1. **Caesar Cipher**: Configurable shift (1 to 25, default 3) over A-Z/a-z modulo 26 and digits 0-9 modulo 10.
+2. **ROT13+5 / ROT47**: Self-inverse alphanumeric ROT13+5 (default) or printable ASCII ROT47 (codes 33 to 126).
+
+### 02. Mathematical Substitution
+3. **Atbash**: Self-inverse mirror mapping A-Z and 0-9.
+4. **Affine Cipher**: Modular linear transformation `(a*x + b) mod 26` for letters using valid mod-26 coprimes `a`, plus a deterministic invertible mod-10 multiplier for digits.
+
+### 03. Keyed Polyalphabetic
+5. **Vigenere Cipher**: Polyalphabetic key shift (default `CLAVE`) over letters modulo 26 and digits modulo 10.
+6. **Beaufort Cipher**: Reciprocal polyalphabetic cipher (default `ENIGMA`), self-inverse across encode and decode.
+
+### 04. Transposition and Coordinates
+7. **Rail Fence**: Exact zig-zag wave transposition and inverse reconstruction over 2 to 8 rails (default 3).
+8. **Polybius Square 6x6**: Alphanumeric 6x6 matrix (A-Z, 0-9) mapping characters to 11-66 coordinates in Spaced or Compact mode.
+
+### 05. Signal and Bitwise Stream
+9. **Morse Code (ITU)**: Complete ITU-R M.1677 mapping for A-Z, 0-9, and standard punctuation, with an offline 600 Hz Web Audio API tone synthesizer.
+10. **XOR Stream (Hex)**: Repeating UTF-8 key bitwise XOR serialized as uppercase 2-digit hexadecimal bytes, with strict hex validation on decode.

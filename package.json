@@ -1,0 +1,26 @@
+{
+  "name": "ciphers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-cipher cryptographic workbench built by Raggiodev (Fernando Andres Raggio)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test:ciphers": "tsx scripts/verify-ciphers.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}

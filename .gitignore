@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local agent tooling
+.agent/
+.agents/
+.impeccable/
+
+# Editor / logs
+*.log
+.vscode/*
+!.vscode/extensions.json
