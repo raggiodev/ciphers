@@ -54,7 +54,7 @@ export interface Translations {
 
 export const TRANSLATIONS: Record<Language, Translations> = {
   es: {
-    documentTitle: 'Ciphers | Banco criptográfico en tiempo real',
+    documentTitle: 'Ciphers - Banco criptográfico en tiempo real | Raggiodev',
     skipToInput: 'Ir a Entrada',
     langSwitcherLabel: 'Seleccionar idioma',
     themeDark: 'Oscuro',
@@ -124,7 +124,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
   },
   en: {
-    documentTitle: 'Ciphers | Real-Time Cryptographic Workbench',
+    documentTitle: 'Ciphers - Real-Time Cryptographic Workbench | Raggiodev',
     skipToInput: 'Skip to Input',
     langSwitcherLabel: 'Select language',
     themeDark: 'Dark',
