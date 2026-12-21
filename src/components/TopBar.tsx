@@ -26,7 +26,7 @@ export function TopBar({
           <a href="#top" className="brand-wordmark">
             Ciphers
           </a>
-          <span className="brand-domain mono-data">ciphers.raggiodev.com</span>
+          <span className="brand-domain mono-data">By Raggiodev</span>
         </div>
 
         <div className="top-controls">

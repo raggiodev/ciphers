@@ -108,7 +108,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     liveUsedStatus: (cipherName) => `Salida de ${cipherName} cargada en Entrada.`,
     footerPrivacyNote: 'Procesamiento 100% local en memoria. Sin analítica ni envío de datos.',
     footerCreditPrefix: 'Desarrollado por',
-    authorCreditName: 'Raggiodev (Fernando Andres Raggio)',
+    authorCreditName: 'Raggiodev',
     samples: [
       'Hola mundo 2026',
       'Seguridad defensiva: cero telemetría, 100% local.',
@@ -178,7 +178,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     liveUsedStatus: (cipherName) => `${cipherName} output loaded into Input.`,
     footerPrivacyNote: '100% client-side in-memory processing. Zero analytics, zero data transmission.',
     footerCreditPrefix: 'Developed by',
-    authorCreditName: 'Raggiodev (Fernando Andres Raggio)',
+    authorCreditName: 'Raggiodev',
     samples: [
       'Hello world 2026',
       'Defensive security: zero telemetry, 100% local.',

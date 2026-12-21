@@ -3,7 +3,7 @@
 Banco de trabajo criptográfico 100% local en navegador que ejecuta 10 motores clásicos y bitwise en tiempo real de forma simultánea.
 
 - Sitio en producción: https://ciphers.raggiodev.com
-- Autor: [Raggiodev (Fernando Andres Raggio)](https://raggiodev.com)
+- Autor: [Raggiodev](https://raggiodev.com)
 
 ## Arquitectura y privacidad
 
